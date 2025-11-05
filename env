@@ -1,0 +1,17 @@
+# Email Configuration (cPanel SMTP settings)
+SMTP_HOST=mail.getmoje.com
+SMTP_PORT=587
+SMTP_SECURE=false
+SMTP_USER=noreply@getmoje.com
+SMTP_PASS=your-actual-email-password
+
+# Server Configuration
+PORT=5000
+NODE_ENV=development
+
+# CORS Configuration
+FRONTEND_URL=http://localhost:5173
+
+# Email Templates
+ADMIN_EMAIL=mojeteams@gmail.com
+FROM_EMAIL=noreply@getmoje.com
